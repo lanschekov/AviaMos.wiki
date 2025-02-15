@@ -6,6 +6,7 @@
 * [Ортиков Рамиз Умидович](https://github.com/ramizortiqov)
 ## Документация
 Структура репозитория
+
 ![branches](https://github.com/user-attachments/assets/a2edc5e8-09ca-4dd0-b53f-bcfe0fd7f76b)
 ## Ход работы
 _Здесь будет пополняться еженедельный отчет формата "кто, что и когда сделал"._
