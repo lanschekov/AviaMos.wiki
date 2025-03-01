@@ -7,6 +7,6 @@
 ## Документация
 Структура репозитория
 
-![branches](https://github.com/user-attachments/assets/a2edc5e8-09ca-4dd0-b53f-bcfe0fd7f76b)
+![Git illustration (branches)](https://github.com/lanschekov/AviaMos/blob/documents/git_illustration.png)
 ## Ход работы
 _Здесь будет пополняться еженедельный отчет формата "кто, что и когда сделал"._
